@@ -1,7 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Clock, Globe2, Database, Zap, ArrowRight, Github } from "lucide-react"
+import { Clock, Globe2, Database, Zap, ArrowRight } from "lucide-react"
 
 export default function Home() {
   const features = [
