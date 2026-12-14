@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@mrjasonroy/cache-components-cache-handler':
-        specifier: 16.2.9
-        version: 16.2.9(next@16.5.1(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)
+        specifier: 16.5.2
+        version: 16.5.2(next@16.5.1(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)
       class-variance-authority:
         specifier: 0.7.1
         version: 0.7.1
@@ -430,11 +430,21 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@mrjasonroy/cache-components-cache-handler@16.2.9':
-    resolution: {integrity: sha512-nt6B/h8adMAGFTUiFQVgbfTqPuBIwgS3xMai8zFKuil7pd0A6VgDp4M0D8HH9n99E1UuUu4o/EuIL2RTwR1muA==}
-    engines: {node: '>=22.0.0'}
+  '@mrjasonroy/cache-components-cache-handler@16.5.2':
+    resolution: {integrity: sha512-F4DLsqv3bLqxhQfBkYTDIfPBJM18G/Ji9Rtvv2cujLu1L7OuUAgBBuA/12ZSwtu6sm2WBltTSIXAhxmwKMA3tQ==}
+    engines: {node: '>=22.3.0'}
     peerDependencies:
-      next: ^16.0.0
+      '@aws-crypto/sha256-js': ^5.2.0
+      '@aws-sdk/credential-provider-node': ^3.0.0
+      '@smithy/signature-v4': ^5.0.0
+      next: ~16.5.0
+    peerDependenciesMeta:
+      '@aws-crypto/sha256-js':
+        optional: true
+      '@aws-sdk/credential-provider-node':
+        optional: true
+      '@smithy/signature-v4':
+        optional: true
 
   '@napi-rs/wasm-runtime@1.2.5':
     resolution: {integrity: sha512-HshSvXzmBxNzqejd3k/KemgQ3hdREUYFRRrgxOZ+gPljDIsO2SDZrVZMd4Z/HsxudQbE62OVyVFE8z9BCurfjA==}
@@ -3350,7 +3360,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mrjasonroy/cache-components-cache-handler@16.2.9(next@16.5.1(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)':
+  '@mrjasonroy/cache-components-cache-handler@16.5.2(next@16.5.1(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)':
     dependencies:
       next: 16.5.1(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     optionalDependencies:
