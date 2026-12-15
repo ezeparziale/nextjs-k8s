@@ -1,13 +1,9 @@
 import type { NextConfig } from "next"
+import { withCache } from "@mrjasonroy/cache-components-cache-handler"
 
-const nextConfig: NextConfig = {
+const nextConfig: NextConfig = withCache({
   partialPrefetching: true,
   cacheComponents: true,
-  cacheHandlers: {
-    default: require.resolve("./cache-handler.mjs"),
-    remote: require.resolve("./cache-handler.mjs"),
-  },
-  cacheMaxMemorySize: 0, // disable default in-memory caching
   images: {
     remotePatterns: [{ hostname: "images.unsplash.com" }],
   },
@@ -25,6 +21,6 @@ const nextConfig: NextConfig = {
       },
     },
   },
-}
+}, { useCache: "redis" })
 
 export default nextConfig
