@@ -1,6 +1,6 @@
 "use client"
 
-import { Clock12Icon, Clock3Icon, HomeIcon, ListIcon, TimerIcon } from "lucide-react"
+import { Clock12Icon, Clock3Icon, HomeIcon, LayersIcon, ListIcon, TimerIcon } from "lucide-react"
 
 import {
   Sidebar,
@@ -46,6 +46,11 @@ const items = [
     title: "Seconds",
     url: "/seconds",
     icon: TimerIcon,
+  },
+  {
+    title: "PPR",
+    url: "/ppr",
+    icon: LayersIcon,
   },
 ]
 
