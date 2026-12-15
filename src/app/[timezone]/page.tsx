@@ -17,7 +17,7 @@ export async function generateStaticParams() {
 }
 
 async function getTime(timezone: string) {
-  "use cache"
+  "use cache: remote"
   cacheTag("time-data", `time-data:${timezone}`)
   cacheLife({ stale: REVALIDATE_SECONDS })
 
