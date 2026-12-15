@@ -2,8 +2,7 @@
 
 Next.js web application with 2 pods sharing cache.
 
-> [!NOTE]
-> You can also check the other branches for **Next.js 14** (`main-14`),
+> [!NOTE] You can also check the other branches for **Next.js 14** (`main-14`),
 > **Next.js 15** (`main-15`) or **Redis Strings** (`redis-strings`) as there are
 > variants that may also be useful to you.
 
@@ -42,24 +41,18 @@ I added `cache-handler.mjs` and configured the `cacheHandlers` property in
 `next.config.ts`.
 
 ```typescript
-  cacheComponents: true,
-  cacheHandlers: {
-    default: require.resolve("./cache-handler.mjs"),
-    remote: require.resolve("./cache-handler.mjs"),
-  },
-  cacheMaxMemorySize: 0, // disable default in-memory caching
-```
+import { withCache } from "@mrjasonroy/cache-components-cache-handler"
 
-Additionally, I enabled `cacheComponents: true` to cache the rendered components.
+const nextConfig: NextConfig = withCache({
+  partialPrefetching: true,
+  cacheComponents: true,
+...
+```
 
 I followed this example and the same pages to validate the cache using `use cache`,
 `cacheTag`, `cacheLife`, `updateTag` and `revalidatePath`.
 
-> [!WARNING]
-> Only Next.js 16 + cacheComponents supports these features.
-
-> [!WARNING]
-> CacheHandlers (with S) is different than CacheHandler (without S).
+> [!WARNING] Only Next.js 16 + cacheComponents supports these features.
 
 More info at:
 
@@ -103,5 +96,4 @@ Run in Kubernetes:
 6. Execute `kubectl apply -f k8s/services/redis.yaml`.
 7. Access `http://localhost:3000`.
 
-> [!NOTE]
-> You can use this option to deploy your Docker image on your VPS.
+> [!NOTE] You can use this option to deploy your Docker image on your VPS.
